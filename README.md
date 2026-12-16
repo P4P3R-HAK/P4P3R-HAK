@@ -194,6 +194,8 @@
 - **제6회 호남 사이버보안 컨퍼런스 웹 취약점 경진대회 (2025)** — **Finalist (본선 진출)**
   - 21 vulnerabilities discovered (6 personally identified)
   - Focus: Web vulnerabilities
+- **공공부문 취약점 신고·조치·공개 제도 (2026)** — **Honorable Mention (Individual)**
+- **제8회 TS 보안 허점을 찾아라! (2026)** — **Excellence Award (Team)**
 
 ---
 
